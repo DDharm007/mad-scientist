@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mad-scientist-analytics"
+version = "1.0.0"
+description = "Optional pure-stdlib Python scientific analytics engine for Mad Scientist (Bayesian confidence updating, benchmark statistics, and failure clustering)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+mad-scientist-analytics = "mad_scientist_analytics.cli:main"
