@@ -1,0 +1,37 @@
+{
+  "name": "@mad-scientist/core",
+  "version": "1.0.0",
+  "description": "Core schemas, scientific intelligence engines, storage, security guards, and reporting for Mad Scientist.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DDharm007/mad-scientist.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/DDharm007/mad-scientist/issues"
+  },
+  "homepage": "https://github.com/DDharm007/mad-scientist#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
