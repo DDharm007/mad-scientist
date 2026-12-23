@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a bug in the skill, an adapter, the core toolkit, or the CLI.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Pure Skill (SKILL.md / engines / protocols)
+        - Platform Adapter
+        - Core Toolkit (@mad-scientist/core)
+        - CLI (mad-scientist)
+        - Documentation / Benchmark
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior vs. expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Command or prompt used
+        2. Exact error output
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "OS, Node version, AI coding agent name/version"
