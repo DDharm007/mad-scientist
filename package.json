@@ -1,0 +1,50 @@
+{
+  "name": "mad-scientist-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure Markdown AI Agent Skill (SKILL.md) for experimental engineering — QUESTION EVERYTHING. EXPERIMENT RELENTLESSLY. PROVE YOUR DISCOVERIES.",
+  "keywords": [
+    "ai-agent-skill",
+    "agent-skills",
+    "skill-md",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "cursor",
+    "windsurf",
+    "scientific-method",
+    "experimental-engineering"
+  ],
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @mad-scientist/core && npm run build -w @mad-scientist/adapters && npm run build -w mad-scientist",
+    "typecheck": "npm run typecheck -w @mad-scientist/core && npm run typecheck -w @mad-scientist/adapters && npm run typecheck -w mad-scientist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate:skill": "node scripts/validate-skill.mjs",
+    "validate:docs": "node scripts/validate-docs-links.mjs",
+    "validate:security": "node scripts/security-check.mjs",
+    "validate": "npm run validate:skill && npm run validate:docs && npm run validate:security"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DDharm007/mad-scientist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DDharm007/mad-scientist/issues"
+  },
+  "homepage": "https://github.com/DDharm007/mad-scientist#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
