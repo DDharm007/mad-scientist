@@ -1,0 +1,24 @@
+name: Platform Adapter Request
+description: Request or propose support for an additional AI coding agent.
+title: "[adapter]: "
+labels: ["adapter"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform / Agent Name
+      placeholder: e.g., Gemini CLI, OpenCode, Cline
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Official Documentation URL
+      description: Link to the platform's official skill or rule format documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Known Constraints & Format Details
+      placeholder: File paths, frontmatter fields, character/line limits, progressive disclosure support.
