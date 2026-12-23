@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+packages/cli/skills/
+backends/rust-engine/target/
+__pycache__/
+*.pyc
+
+# Logs & temp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+tmp/
+*.tgz
+
+# Local env & secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Local runtime lab state (repo root only; fixtures/examples are tracked)
+/.mad-scientist/
+
+# Playwright artifacts
+test-results/
+playwright-report/
