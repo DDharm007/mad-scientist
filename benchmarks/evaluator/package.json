@@ -1,0 +1,14 @@
+{
+  "name": "solstice-stays-evaluator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent automated Playwright + axe-core evaluator for Phase II comparative benchmark.",
+  "scripts": {
+    "evaluate": "node evaluate.mjs"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "playwright-core": "^1.49.1"
+  }
+}
