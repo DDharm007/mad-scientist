@@ -1,0 +1,15 @@
+[package]
+name = "mad-scientist-engine"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Optional zero-dependency Rust engine accelerator for Mad Scientist (SHA-256 fingerprinting, streaming JSONL validation, secret scanning, and adaptive persistence decisions)."
+repository = "https://github.com/DDharm007/mad-scientist"
+
+[lib]
+name = "mad_scientist_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mad-scientist-engine"
+path = "src/main.rs"
