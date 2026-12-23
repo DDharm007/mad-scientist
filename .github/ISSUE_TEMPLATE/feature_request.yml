@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose a new capability, protocol improvement, or CLI feature.
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Engineering Gap
+      description: What real limitation does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / Hypothesis
+      description: How should it work while keeping the core skill standalone and lightweight?
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: How would we verify it works?
+      placeholder: Concrete tests, measurements, or benchmark criteria.
