@@ -1,0 +1,28 @@
+{
+  "condition": "baseline",
+  "agent": "Generic AI Builder (no Mad Scientist skill)",
+  "model": "Gemini Neon (High)",
+  "environment": "Windows win32-x64, Node v24.21.0, Vite + React + TypeScript",
+  "specification": "benchmarks/SPECIFICATION.md",
+  "startedAt": "2026-12-24T06:21:35Z",
+  "finishedAt": "2026-12-24T06:29:40Z",
+  "durationSeconds": 485,
+  "tokenUsage": "unavailable (not exposed by host harness)",
+  "cost": "unavailable (not exposed by host harness)",
+  "build": {
+    "typecheckExit": 0,
+    "testsPassed": 7,
+    "testFilesPassed": 1,
+    "buildExit": 0,
+    "jsRawKb": 382.35,
+    "jsGzipKb": 112.86,
+    "cssRawKb": 44.39,
+    "cssGzipKb": 8.31
+  },
+  "builderSelfReportedLimitations": [
+    "No live availability calendar / date-conflict blocking",
+    "No Playwright/browser screenshot check performed during build turn",
+    "Demo/local auth persistence only (clearly disclosed in UI)",
+    "3 transitive dev-tooling advisories reported by npm install"
+  ]
+}
