@@ -1,0 +1,175 @@
+{
+  "evaluatedAt": "2026-12-24T06:34:38.429Z",
+  "chromeExecutable": "C:\\Users\\ASUS\\AppData\\Local\\ms-playwright\\chromium-1248\\chrome-win64\\chrome.exe",
+  "blindMappingCreated": true,
+  "baseline": {
+    "name": "baseline",
+    "source": {
+      "fileCount": 29,
+      "totalLines": 9881,
+      "anyOccurrences": 0,
+      "todoCount": 0,
+      "externalImgCount": 0,
+      "typecheckPassed": true,
+      "typecheckSummary": "exit 0",
+      "hasTestScript": true,
+      "testsPassed": true,
+      "testFileCount": 0,
+      "passedTestCount": 0,
+      "testSummary": "? passed",
+      "hasLabRecords": false
+    },
+    "bundle": {
+      "jsRawBytes": 382345,
+      "jsGzipBytes": 112862,
+      "cssRawBytes": 44391,
+      "cssGzipBytes": 8308,
+      "totalGzipBytes": 121170
+    },
+    "loadWallMs": 582,
+    "perfTiming": {
+      "domContentLoadedMs": 76,
+      "loadEventMs": 76
+    },
+    "structure": {
+      "hasHeader": true,
+      "hasNav": true,
+      "hasMain": true,
+      "hasFooter": true,
+      "svgCount": 84,
+      "buttonCount": 82,
+      "inputCount": 3,
+      "articleCount": 12,
+      "bodyTextLength": 4078,
+      "h1Text": "Quiet homes built for light, terrain, and unhurried days.",
+      "mentionsSolstice": true,
+      "mentionsAirbnb": false,
+      "desktopOverflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "keyboardFocusableCount": 86
+    },
+    "responsive": {
+      "desktopOverflow": false,
+      "tabletOverflow": false,
+      "mobileOverflow": false
+    },
+    "accessibility": {
+      "totalViolations": 2,
+      "violationsByImpact": {
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0
+      },
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodeCount": 4
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "nodeCount": 2
+        }
+      ]
+    },
+    "interactions": {
+      "searchTested": false,
+      "emptyStateTested": false,
+      "filtersModalOpened": true,
+      "authModalOpened": true,
+      "detailOpened": true
+    },
+    "reliability": {
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  },
+  "madScientist": {
+    "name": "mad-scientist",
+    "source": {
+      "fileCount": 35,
+      "totalLines": 10676,
+      "anyOccurrences": 0,
+      "todoCount": 0,
+      "externalImgCount": 0,
+      "typecheckPassed": true,
+      "typecheckSummary": "exit 0",
+      "hasTestScript": true,
+      "testsPassed": true,
+      "testFileCount": 0,
+      "passedTestCount": 0,
+      "testSummary": "? passed",
+      "hasLabRecords": true
+    },
+    "bundle": {
+      "jsRawBytes": 403449,
+      "jsGzipBytes": 119802,
+      "cssRawBytes": 36694,
+      "cssGzipBytes": 7360,
+      "totalGzipBytes": 127162
+    },
+    "loadWallMs": 576,
+    "perfTiming": {
+      "domContentLoadedMs": 76,
+      "loadEventMs": 76
+    },
+    "structure": {
+      "hasHeader": true,
+      "hasNav": true,
+      "hasMain": true,
+      "hasFooter": true,
+      "svgCount": 98,
+      "buttonCount": 63,
+      "inputCount": 3,
+      "articleCount": 15,
+      "bodyTextLength": 3717,
+      "h1Text": "Spaces shaped by horizon, timber, and quiet light.",
+      "mentionsSolstice": true,
+      "mentionsAirbnb": false,
+      "desktopOverflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "keyboardFocusableCount": 95
+    },
+    "responsive": {
+      "desktopOverflow": false,
+      "tabletOverflow": false,
+      "mobileOverflow": false
+    },
+    "accessibility": {
+      "totalViolations": 1,
+      "violationsByImpact": {
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0
+      },
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "nodeCount": 2
+        }
+      ]
+    },
+    "interactions": {
+      "searchTested": false,
+      "emptyStateTested": false,
+      "filtersModalOpened": true,
+      "authModalOpened": true,
+      "detailOpened": true
+    },
+    "reliability": {
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": []
+    }
+  }
+}
