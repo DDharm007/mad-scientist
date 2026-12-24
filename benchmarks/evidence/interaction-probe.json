@@ -1,0 +1,37 @@
+{
+  "probedAt": "2026-12-24T06:38:13.844Z",
+  "baseline": {
+    "name": "baseline",
+    "failedRequests": [],
+    "searchFiltered": true,
+    "emptyStateShown": true,
+    "categoryFilterWorks": true,
+    "wishlistPersisted": true,
+    "detailUrl": "http://127.0.0.1:4181/#/property/rorbu-aurora-cabin",
+    "hasPriceBreakdown": true,
+    "hasHostProfile": true,
+    "hasReviews": true,
+    "hasRules": true,
+    "lightboxOpened": true,
+    "invalidDateCaught": true,
+    "notFoundHandled": true,
+    "authValidationWorks": true
+  },
+  "madScientist": {
+    "name": "mad-scientist",
+    "failedRequests": [],
+    "searchFiltered": true,
+    "emptyStateShown": true,
+    "categoryFilterWorks": true,
+    "wishlistPersisted": true,
+    "detailUrl": "http://127.0.0.1:4182/#/stay/big-sur-driftwood-house",
+    "hasPriceBreakdown": true,
+    "hasHostProfile": true,
+    "hasReviews": true,
+    "hasRules": true,
+    "lightboxOpened": true,
+    "invalidDateCaught": true,
+    "notFoundHandled": true,
+    "authValidationWorks": true
+  }
+}
